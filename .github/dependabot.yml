@@ -1,0 +1,9 @@
+version: 2
+updates:
+  - package-ecosystem: bun
+    directory: /
+    commit-message:
+      prefix: perf
+      include: scope
+    schedule:
+      interval: daily
