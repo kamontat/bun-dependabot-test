@@ -1,0 +1,13 @@
+{
+  "name": "@kcws-example/app-c",
+  "private": true,
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "debug": "4.4.0"
+  },
+  "devDependencies": {
+    "@kcws-example/app-a": "workspace:*"
+  }
+}
