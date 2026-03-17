@@ -1,0 +1,14 @@
+{
+  "name": "@kcws-example/app-a",
+  "private": true,
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2"
+  }
+}
